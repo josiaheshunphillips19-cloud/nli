@@ -1,0 +1,9 @@
+{
+  "name": "nli-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Neo Learning Initiative - static build for Vercel deployment",
+  "scripts": {
+    "build": "echo 'No build required'"
+  }
+}
